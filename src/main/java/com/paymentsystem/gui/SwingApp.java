@@ -155,7 +155,7 @@ public class SwingApp extends JFrame {
         // 核心功能标签页
         JTabbedPane tabbedPane = new JTabbedPane();
         tabbedPane.addTab("1. 业务管理(跨库处理)", buildBusinessTab());
-        tabbedPane.addTab("2. 订单管理(分布式事务)", buildOrderTab());
+        tabbedPane.addTab("2. 订单管理（JDBC 事务）", buildOrderTab());
         tabbedPane.addTab("3. 数据统计(聚合报表)", buildStatsAndInteractiveTab());
         tabbedPane.addTab("4. 用户设置(MySQL)", buildUserSettingTab());
 
@@ -308,7 +308,7 @@ public class SwingApp extends JFrame {
 
         JPanel top = new JPanel(new FlowLayout(FlowLayout.LEFT));
         JTextField itemIdField = new JTextField(8);
-        JButton createOrderBtn = new JButton("发起支付事务");
+        JButton createOrderBtn = new JButton("提交订单");
 
         top.add(new JLabel("购买商品 ID:")); top.add(itemIdField);
         top.add(new JLabel("支付金额自动使用商品价格"));

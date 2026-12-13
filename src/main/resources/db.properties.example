@@ -1,0 +1,19 @@
+# Copy this file to db.properties and replace the placeholders with local values.
+# Never commit db.properties.
+
+# MySQL
+mysql.url=jdbc:mysql://localhost:3306/payment_system?useSSL=false&serverTimezone=UTC&characterEncoding=UTF-8&allowPublicKeyRetrieval=true
+mysql.username=root
+mysql.password=change_me
+mysql.driver=com.mysql.cj.jdbc.Driver
+
+# HikariCP
+mysql.pool.maximumPoolSize=10
+mysql.pool.minimumIdle=5
+mysql.pool.connectionTimeout=30000
+mysql.pool.idleTimeout=600000
+mysql.pool.maxLifetime=1800000
+
+# MongoDB
+mongodb.uri=mongodb://localhost:27017
+mongodb.database=payment_system_mongo

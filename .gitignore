@@ -1,0 +1,56 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+# IDEA文件
+.idea/
+*.iml
+# Maven编译目录
+target/
+# 日志、临时文件
+*.log
+# 系统缓存
+.DS_Store
+
+# 本地数据库凭据（仅提交 db.properties.example）
+src/main/resources/db.properties
+
+# 含个人信息的课程材料
+docs/*实习报告*.pdf
+docs/*项目答辩*.pptx
